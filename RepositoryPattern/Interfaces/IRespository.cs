@@ -11,8 +11,8 @@ namespace RepositoryPattern.Interfaces
     {
         Task<IEnumerable<T>> GetAllAsync();
         Task AddAsync(T entity);
-        Task UpdateAsync(T entity);
-        Task DeleteAsync(T entity);
+        void Update(T entity);
+        void Delete(T entity);
         Task DeleteByIdAsync(int id);
         Task<TResult> ExecuteQueryAsync<TResult>(
                 Func<IQueryable<T>, Task<TResult>> queryBlock);
